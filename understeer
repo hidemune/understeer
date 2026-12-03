@@ -64,7 +64,8 @@ fi
 # oversteer を別途インストールし、auto00という名前でプロファイルを作成しておいてください。
 # 「Force Feedback」タブで各種Gainをお好みの強さで設定します。
 # 同じ設定でプロファイルを複数作っておくと、「GameがFFBを切ってしまう場合」に切り替えが楽です。
-oversteer -p auto00 -g 2>/dev/null &
+#oversteer -p auto00 -g 2>/dev/null &
+bash ./autoInit.sh &
 
 echo ""
 echo "You can select \"Force feedback mode:\""
